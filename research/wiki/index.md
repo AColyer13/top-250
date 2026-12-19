@@ -1,0 +1,173 @@
+# Index
+
+Catalog for the Top 250 wiki. Read this before a query. Sections stay in this order: Sources, Concepts, Entities, Syntheses. Entries inside a section are alphabetized by title. Each entry has the page slug in double brackets, a one-line summary, and the wiki status.
+
+`raw/` holds no deposited file. Do not ingest `raw/.gitkeep`. An empty `raw/` directory is not a gate. A publisher page opened at its URL can support KEEP. A file that was not opened is not evidence.
+
+## Sources
+
+- [[adler-1990-selection-note]] — Adler, September 1997: editor in chief of the second edition, 511 works, four first-edition titles proposed for omission. Status: KEEP. The 1990 page images stay unopened.
+- [[afi-100-movies-2007-archive]] — Archived AFI page, dateline 20 June 2007, jury of 1,500. Status: KEEP; the year for *The General* is CONTESTED.
+- [[afi-100-movies-tenth-anniversary]] — Current AFI page of the tenth-anniversary 100, ranks 1–100. Status: KEEP; the year for *The General* is CONTESTED.
+- [[apple-music-100-best-albums]] — Apple Music's 13 May 2024 hundred, independent of streaming numbers. Status: KEEP; no points formula is printed.
+- [[bbc-bfi-100-british-films-1999]] — BBC News, 23 September 1999: the BFI 100, voted for by 1,000 leading figures, The Third Man first. Status: KEEP; 1,000 voters, Nic Roeg, and Sidney J Furle are CONTESTED with the institute's pages.
+- [[bbc-big-read-11-december-2003]] — BBC press release, 11 December 2003: 500,000 votes that morning, and a top 10 that is not the final order. Status: KEEP. A count beside a title, and the mid-series five, are DROP.
+- [[bbc-big-read-final-ranking]] — BBC Big Read final ranking of the Top 21, after programmes from 18 October to 13 December 2003. Status: KEEP. A vote count on this page is DROP. The 13 December release prints 750,000.
+- [[bbc-big-read-october-2003]] — BBC Big Read October 2003 press pages: alphabetical top 21, weekly vote, ranks 22–100. Status: KEEP. Three title strings, Corelli, 140,000, and the SMS price are CONTESTED. The press-pack drop is superseded.
+- [[bbc-big-read-press-pack-2003]] — Press pack modified 2 October 2003: alphabetical hundred on pages 8–10, voting rules on page 11. Status: KEEP. Seven title strings, the Toddington tense, and the close of the web vote are CONTESTED.
+- [[bbc-big-read-top-100]] — BBC Big Read numerical top 100, with the April 2003 rules and the count of nominees. Status: KEEP. Three strings in ranks 22–100, and Corelli, are CONTESTED with the 18 October press page. The press pack adds 1984, Nightwatch, and the missing space in the Lewis title.
+- [[bbc-big-read-top-200]] — BBC Big Read top 200, ranks 101–200, nomination results with no vote counts. Status: KEEP. Rank 190's author string is printed without a break.
+- [[bbc-big-read-winner-2003]] — BBC press release, 13 December 2003: 750,000 votes for the Top 21, The Lord of the Rings at 23%. Status: KEEP. 23% and 18.1% are CONTESTED with the next day's news counts.
+- [[bbc-culture-100-tv-21st-century]] — BBC Culture's 19 October 2021 top 100 television series, with its language and gender counts. Status: KEEP.
+- [[bbc-culture-tv-voters-2021]] — Points formula and the 1 January 2000 pilot cutoff for that poll. Status: KEEP.
+- [[bbc-don-quixote-2002]] — BBC News, 7 May 2002: Don Quixote won 50% more votes than any other book. Status: KEEP; the rest of the hundred is DROP.
+- [[bbc-edge-games-poll-2007]] — BBC News, 2 July 2007, on Edge's three-stage games poll and its top 10. Status: KEEP.
+- [[bbc-news-big-read-2003]] — BBC News, 14 December 2003, 01:34 GMT: The Lord of the Rings won 174,000 votes, called 23% of the poll. Status: KEEP. That 23%, and 135,000 against 18.1%, are CONTESTED with the press release.
+- [[bfi-100-british-films-1999]] — BFI pages, early 1999 ballot: 1,000 booklets, more than 25,700 votes, 820 films, The Third Man first. Status: KEEP; Michael Caine's six, the director count, and the BBC's 1,000 voters are CONTESTED.
+- [[bokklubben-verdensbiblioteket-2009]] — De norske Bokklubbene, 11 November 2009: a 2002 author vote, Don Quijote first. Status: KEEP; the other 99 ranks are DROP.
+- [[bokklubben-verdensbiblioteket-list]] — Bokklubben's own hundred, alphabetical and unranked. Don Quixote had 50% more votes than any other book. Status: KEEP; three labels are CONTESTED.
+- [[edge-100-best-games-2009]] — Edge Staff, 9 March 2009: 100 games to play today, Ocarina of Time first, abridged from issue 200. Status: KEEP; the question mark after "right now" is CONTESTED with the 2012 capture. A voter total is DROP.
+- [[edge-100-greatest-videogames-2015]] — Edge special, copyright 2015: 100 games, Dark Souls first, one entry from a straight-up sequel series. Status: KEEP; the format list is CONTESTED with the 25 September 2015 GamesRadar note. A voter total is DROP.
+- [[edge-december-2023-greatest-games]] — Edge, December 2023: ranks 81–100, 876 nominated games, and a vote-split note naming Fire Emblem and Dragon Quest. Status: KEEP. Ranks 1–80 of the article stay unread. A 7 October 2023 news page prints them. Yakuza 0's year and Greg Lobanov are CONTESTED. A year, a tally, and an exact voter total are DROP.
+- [[edge-issue-390-2023]] — Edge Staff, 5 October 2023: issue 390's largest poll, 100 games of 30 years, 148 pages. Status: KEEP. Ranks 81–100 are on the December 2023 feature. Ranks 11–80 are on the 7 October news page. The magazine text of those ranks stays unread. The top ten is on the GamesRadar page.
+- [[edge-top-100-games-2007]] — Edge Online, 2 July 2007: one hundred games, from readers, the industry, and Edge's editors. Status: KEEP; a voter total is DROP.
+- [[gamesradar-edge-390-2023]] — Ali Jones, 5 October 2023: Edge issue 390's top ten, Breath of the Wild first. Status: KEEP; "most important" is CONTESTED with "greatest," and Grag Lobanov with Greg. Ranks 11–80 are on the 7 October news page. The magazine text stays unread.
+- [[great-books-1952-internet-archive]] — Founders' edition, [1952], W. Benton: MARC 505 lists 54 volume-labels. Status: KEEP; the page heading, the extent, and the spelling Appollonius are CONTESTED.
+- [[great-books-1990-marc]] — LCCN 90080213: Adler editor in chief, 61 volumes, contents 1–60. Status: KEEP; the edition string is CONTESTED; the page images are DROP.
+- [[great-books-volume-16-1952]] — Volume 16, 1952: Almagest page 1, Revolutions page 505, Kepler excerpts at pages 845 and 1009. Status: KEEP.
+- [[great-conversation-1952]] — Hutchins, copyright 1952: 443 works, 74 authors, final decision his. Status: KEEP; Apollonius is CONTESTED with the catalog note.
+- [[great-conversation-1990-marc]] — 1990 reader's guide, 100 pages: Adler's essay, Fadiman's essay, Hutchins excerpts. Status: KEEP; the essay text is DROP.
+- [[ign-top-100-games-2019]] — IGN's 2018 and 2019 hundreds: Super Mario World first on both. The 2019 criterion asks whether a game is still excellent in 2019. Status: KEEP. God of War's year, the Portal "swapped", the removal inventory, and the Civilization IV year are CONTESTED. A staff count is DROP.
+- [[ign-top-100-games-2021]] — IGN Staff, posted 31 December 2021: 100 games, Breath of the Wild first. The 23 May 2024 modified time did not change the headings. Status: KEEP; a staff count is DROP. The unopened 2018 and 2019 orders are superseded.
+- [[imdb-ratings-faq]] — IMDb Ratings FAQ updated 9 February 2026, including the Top 250 formula. Status: KEEP; the live charts of 11 November 2026 are DROP. The TV floor, 25,000 ratings, is CONTESTED with the 10 November 2026 chart.
+- [[imdb-top-250-movies-2026-11-15]] — IMDb movie chart archived 15 November 2026, 08:03:14 UTC: 250 ranks, Shawshank Redemption first. Status: KEEP; a printed chart date and a computed weighted rating are DROP.
+- [[imdb-top-250-tv-2026-11-10]] — IMDb TV chart archived 10 November 2026, 01:10:41 UTC: 250 ranks, Breaking Bad first, floor 10000 users. Status: KEEP; the floor is CONTESTED with the Ratings FAQ.
+- [[le-monde-cent-du-siecle]] — Fnac and Le Monde rules of 19 March 1999: 200 preselected titles, ideal list by citations. Status: KEEP. This rules page does not print the hundred.
+- [[le-monde-films-disques-1999]] — Page 32, 15 October 1999: Abbey Road first, Les Temps modernes first, both hundreds printed. Status: KEEP; nationality percentages are CONTESTED.
+- [[le-monde-palmares-1999-10-15]] — 15 October 1999 lede: Camus, Chaplin, and the Beatles acclaimed. Status: KEEP. The ranks are on the newspaper pages.
+- [[metacritic-best-games]] — Metascore rule, and the first 50 games on the chart read 11 November 2026. Status: KEEP.
+- [[metacritic-best-games-2026-11-22]] — Same chart on 22 November 2026: 100 cards, Grand Theft Auto VI first at 99, 14,471 results. Status: KEEP; the Tekken 3 card date is CONTESTED.
+- [[modern-library-100-best-about]] — Publisher about page: readers' novel poll, 20 July 1998 to 20 October 1998, 217,520 votes. Status: KEEP; a ballot design is DROP.
+- [[modern-library-100-best-nonfiction]] — Board hundred public by 8 May 1999, The Education of Henry Adams first; readers' hundred on the 2010 page, The Virtue of Selfishness first. Status: KEEP; ranks 36 and 78, Williams James, the October 1999 counted hundred, and the press release's language and spellings are CONTESTED.
+- [[modern-library-board-100]] — Board hundred from the 2010 Modern Library capture. The 2001 page also prints the plural at rank 63. Status: KEEP; rank 63 is CONTESTED.
+- [[modern-library-board-1999]] — Publisher board page, captures of 8 May and 12 October 1999: 18 members, 10 marked for the novels, 13 marked for the nonfiction. Status: KEEP; the Schlesinger string is CONTESTED. Angelou and Chernow are unmarked.
+- [[modern-library-nonfiction-press-1999]] — Press release datelined 29 April 1999: thirteen voting members, over 900 titles, two rounds. Status: KEEP; the language rule, Eliott, Menken, and the "every book" sentence are CONTESTED. A point scale is DROP.
+- [[modern-library-nonfiction-results-1999]] — Results page, 12 October 1999: poll opened 9:00 PM EST on 29 April 1999, 194,829 votes, Virtue of Selfishness 16,168. Status: KEEP; the March 2000 hundred and the sum 196,852 are CONTESTED. A ballot length is DROP.
+- [[modern-library-novels-poll-2000]] — Novels page, 15 August 2000: 217,520 votes over both hundreds, Wapshot Chronicles at board rank 63, Ironweed at 92. Status: KEEP. A count beside a novel is DROP.
+- [[modern-library-poll-notes-1999]] — Registration by e-mail on 8 May 1999, Ironweed 1983, and the news page's 7,158. Status: KEEP. A public ballot length is DROP.
+- [[modern-library-radcliffe-1999]] — Publisher page, 12 October 1999: 100 Radcliffe students, 400 titles, presented to Cerf on 24 July 1998. Status: KEEP. The hundred matches the 2001 page. A scoring scale is DROP.
+- [[modern-library-radcliffe-rival-1998]] — Publisher page of the Radcliffe hundred, 21 July 1998, *The Great Gatsby* first. Status: KEEP; a student count on this URL is DROP, and the 12 October 1999 page prints 100 students and 400 titles; *In Cold Blood* and the Toklas spelling are CONTESTED with the nonfiction board list.
+- [[modern-library-readers-100]] — Readers' hundred on the 2010 capture, beginning with Atlas Shrugged. Status: KEEP. The 217,520 total is on the about page.
+- [[modern-library-top-100-prh]] — Current Penguin Random House page: eight women, American majority, language prompt. Status: KEEP; rank 63 is CONTESTED.
+- [[nintendo-everything-edge-2017]] — Nintendo Everything, 30 August 2017, and My Nintendo News: a hundred for a 2017 Edge special, Breath of the Wild first. Status: KEEP. Thirteen title strings are CONTESTED with Video Game Canon. The magazine was not opened.
+- [[nintendo-everything-edge-2023]] — Nintendo Everything, 7 October 2023: a hundred for Edge's 30-year poll, Breath of the Wild first, Street Fighter IV at 80. Status: KEEP. Eight Canon strings, ten ResetERA strings, Disco Elyisium, and Hobby Consolas's puesto 22 are CONTESTED. The magazine's ranks 1–80 stay unread.
+- [[nyt-best-books-21st-century-2024]] — Times hundred read from a 21 July 2024 capture: 503 voters, My Brilliant Friend first. Status: KEEP.
+- [[nyt-modern-library-novels-1998]] — Paul Lewis, 20 July 1998: ten board members, 9 of 10 for the top five, rank 63 *The Wapshot Chronicles*. Status: KEEP.
+- [[polygon-500-best-games-2017]] — Polygon Staff, 27 November 2017: 500 games, Tetris first, 2017 releases cut. The 30 November capture of ranks 101–200 matches the live lines. Status: KEEP; rank 338's year is CONTESTED.
+- [[resetera-edge-390-2023]] — ResetERA, cvbas, 5 October 2023: a hundred for Edge issue 390, Breath of the Wild first. Status: KEEP. Ten strings are CONTESTED with Nintendo Everything. The magazine's ranks 1–80 stay unread.
+- [[rolling-stone-100-tv-2016]] — Rolling Stone's 21 September 2016 TV hundred, ranks from the page gallery. Status: KEEP.
+- [[rolling-stone-100-tv-2022]] — Rolling Stone's 26 September 2022 TV hundred, ranks from the page gallery. Status: KEEP.
+- [[rolling-stone-500-albums-2003-list]] — Posted 18 November 2003. Ranks 101–300 are now read, with the earlier slices. Status: KEEP; a panel size is DROP.
+- [[rolling-stone-500-albums-2009-page]] — Page dated 31 May 2009: 2003 poll of 271 and 2009 poll of 100; Sgt. Pepper still first. Status: KEEP.
+- [[rolling-stone-500-albums-2012-page]] — 31 May 2012 page, captured 2 June 2012: same two polls, ranks 1–500 once. Status: KEEP; the voter roster against 271 is CONTESTED.
+- [[rolling-stone-500-albums-2020-essay]] — Jason Fine, 22 September 2020: more than 300 ballots, What's Going On at number one. Status: KEEP.
+- [[rolling-stone-500-albums-2020-voters]] — Voters page read 16 November 2026: 50-album ballots, 300 then 290 points, more than 3,000 albums. Status: KEEP; ranks 3–49 are DROP.
+- [[rolling-stone-500-albums-2023-page]] — Same list URL: 86 and 154 in 2020, 94 and 163 in 2023. Nine gallery entries are dated 22 December 2023. Status: KEEP. The note does not name them.
+- [[rolling-stone-australia-500-2021]] — Rolling Stone Australia, 27 October 2021: 86 albums from this century and 154 new ones. Status: KEEP.
+- [[rolling-stone-tv-2022-vote]] — The 2022 instructions: a top 50, no restrictions, 46 ballots. Status: KEEP.
+- [[savigneau-ecrivains-1999]] — Page 33, 15 October 1999: 5,964 participants, L'Étranger cited 4,225 times. Status: KEEP; 17,000 is DROP.
+- [[sight-and-sound-1952-critics-poll]] — Autumn 1952 issue, web page read 27 November 2026: 63 replies, Bicycle Thieves 25. Status: KEEP; four tying for last is CONTESTED with three cards at =10. The issue prints the same split, and a group at 5 votes.
+- [[sight-and-sound-1952-july-issue]] — Volume 22 no. 1, July–September 1952, page 18: Brussels ten, Potemkin first, four films tied for the remaining places. Status: KEEP; Intolerance's place in that ten is CONTESTED; a vote count is DROP.
+- [[sight-and-sound-1952-october-issue]] — Volume 22 no. 2, October–December 1952, page 58: Bicycle Thieves 25 of 63, three films at 10 votes. Status: KEEP; the essay's four-way tie, the web years, and Intolerance are CONTESTED.
+- [[sight-and-sound-1962-critics-poll]] — Winter 1961-62 web page: 70 answers, Citizen Kane 22. Status: KEEP; the January 1962 label, two caption years, and the issue's years are CONTESTED.
+- [[sight-and-sound-1962-winter-issue]] — Volume 31 no. 1, page 10: Citizen Kane 22, The General 1927, 45 named lists. Status: KEEP; the January label and the web years are CONTESTED.
+- [[sight-and-sound-1972-critics-poll]] — Winter 1971-72 web page: 89 critics, top ten without film votes, runners-up from 8. Status: KEEP; the 1962 issue label, Bicycle Thieves 1949, and Persona 1966 are CONTESTED. The film votes are on the issue.
+- [[sight-and-sound-1972-winter-issue]] — Volume 41 no. 1, page 12: Citizen Kane 32, La Règle du Jeu 28. Status: KEEP; Persona 1967 and The General 1926 are CONTESTED with later printings.
+- [[sight-and-sound-1982-autumn-issue]] — Volume 51 no. 4, page 243: Citizen Kane 45, 122 lists received. Status: KEEP; The General 1926 is CONTESTED with the 1992 reprint.
+- [[sight-and-sound-1982-critics-poll]] — Autumn 1982 web page: fourth time, Vertigo at =7 with L'Avventura and Ambersons, no top-ten votes. Status: KEEP; Singin' in the Rain's years and "fourth" are CONTESTED. The film votes are on the issue.
+- [[sight-and-sound-1992-december-issue]] — Volume 2 issue 8, page 18: critics' Citizen Kane 43, directors' Citizen Kane 30. Pages 20–30 print 132 and 101 name-headers. Status: KEEP; tie order, The General 1927, and 250 against 233 are CONTESTED.
+- [[sight-and-sound-1992-polls]] — December 1992 web page: critics' ten without votes, directors' Kane 30. Status: KEEP; "fourth anniversary" and the tie order are CONTESTED. A critics' film vote on this page stays unprinted. The issue prints it.
+- [[sight-and-sound-2002-all-films]] — 12 October 2002: 885 films voted for, no vote beside a title. Status: KEEP. 885 is not the one-or-two-vote subset.
+- [[sight-and-sound-2002-ballots]] — 253 voter pages, opened 12 December 2026: 145 critics with 10 films, 99 directors with 10. Status: KEEP. Nine director lists are another length. The directors' Godfather cell of 28 matches 28 title lines on 27 ballots. The magazine scan stays DROP.
+- [[sight-and-sound-2002-critics-directors]] — 14 October 2002: critics' top ten directors, Welles and Hitchcock both at 1. Status: KEEP. No vote total is printed.
+- [[sight-and-sound-2002-critics-long]] — 5 November 2002: 60 films with more than 4 critic votes. Citizen Kane 46, Vertigo 41. Status: KEEP. The visible spelling Régle, and 8 1/2 against 8½, are CONTESTED.
+- [[sight-and-sound-2002-critics-top]] — 16 August 2002 critics' top ten: Citizen Kane first, grave Règle at 3, no votes. Status: KEEP. The accent, part II, and Singin' In the Rain are CONTESTED with the long list.
+- [[sight-and-sound-2002-critic-voters]] — Critic roster, same body on 13 October 2002, 2 October 2003, and 18 March 2005: 145 names, Gilbert Adair through Slavoj Zizek. Status: KEEP.
+- [[sight-and-sound-2002-directors-directors]] — 11 August 2002: directors' top ten directors, Welles at 1, three names at 9, no votes. Status: KEEP. The 2021 votes stay on that later page.
+- [[sight-and-sound-2002-directors-long]] — 5 November 2002: 50 films with more than 4 director votes. Citizen Kane 42. Status: KEEP. The order at rank 9 is CONTESTED with the 16 August top ten and the 2021 page.
+- [[sight-and-sound-2002-directors-top]] — 16 August 2002 directors' top ten: Citizen Kane first, Rashomon then Règle at 9, no votes. Status: KEEP. That order is CONTESTED with the 5 November long list.
+- [[sight-and-sound-2002-director-voters]] — 13 October 2002: 108 director names, Roy Andersson through Tian Zhuang-Zhuang. Status: KEEP. 145 plus 108 is not the contents page's 250.
+- [[sight-and-sound-2002-kane-voters]] — 21 October 2002: 46 critics and 42 directors voted for Citizen Kane. Status: KEEP. The two-vote sentence stays CONTESTED.
+- [[sight-and-sound-2002-nul-britannia]] — Nick James, September 2002 feature: ten properly British films with more than one critic vote, summing to 32. Status: KEEP; a composite of 10 beside Touch of Evil is CONTESTED. The 1999 ballot drop is superseded. The magazine page images stay DROP.
+- [[sight-and-sound-2002-poll-landing]] — 11 August 2002: largest poll to date, 145 critics, writers and academics, and 108 directors. Status: KEEP.
+- [[sight-and-sound-2002-republication]] — 17 May 2021 page of the 2002 poll: the same top-ten votes, and Christie's September 2002 essay. Status: KEEP. Two caption years and the directors' order at 9 are CONTESTED. "3 8" is DROP as 38.
+- [[sight-and-sound-2002-september-contents]] — September 2002 contents page, capture 3 August 2012: 250 critics and directors cast their votes. Status: KEEP. 250 is CONTESTED with the rosters' 145 and 108. The magazine scan stays DROP.
+- [[sight-and-sound-2002-vertigo-voters]] — 16 December 2002: 41 critics and 13 directors voted for Vertigo. Status: KEEP. 46 minus 41 is 5, CONTESTED with the two-vote sentence.
+- [[sight-and-sound-2012-all-films]] — All-films capture of 19 August 2012: 2,019 title rows, alphabetical, no ranks. Status: KEEP. The landing's 2,045 is a later sentence.
+- [[sight-and-sound-2012-all-voters]] — All-voters capture of 5 September 2012: 846 critic rows, 198 marked Female, 359 director rows. Status: KEEP; "a quarter" and the directors' 358 are CONTESTED.
+- [[sight-and-sound-2012-analysis]] — Essay of 1 August 2012: Vertigo's margin is 34 votes, and Jeanne Dielman shares no. 35. Status: KEEP; that 35 matches the September chart and is CONTESTED with the 2021 page; no. 105 is CONTESTED. The mere five is the 2002 list's 46 minus 41.
+- [[sight-and-sound-2012-ballots]] — 1,205 voter pages, 17–28 August 2012: 846 critics and 359 directors. Status: KEEP. One critic list has 9 rows. Two director lists have 12. Elephant's credits are CONTESTED on one film id. Three headings differ from the voter index.
+- [[sight-and-sound-2012-critics-100]] — Critics' hundred republished 26 March 2021: 101 cards, Vertigo 191 votes, Citizen Kane 157. Status: KEEP; nine caption years are CONTESTED; four vote counts and Fear Eats the Soul are CONTESTED with the September 2012 chart.
+- [[sight-and-sound-2012-critics-top-250]] — Critics' top 250 page, 3 November 2013: twenty cards opened, three sidebars, maximum 250. Status: KEEP; title strings are CONTESTED with the 2021 hundred and, for one western, with the 20 August 2012 capture; ranks after 20 are DROP.
+- [[sight-and-sound-2012-directors-100]] — Directors' hundred, originally published 2 August 2012: 106 headings, a vote on 105, Fellini 98 on the derived directors list. Status: KEEP; the order at =7 is CONTESTED; shared numerals do not share one vote; 358 is CONTESTED with 359.
+- [[sight-and-sound-2012-directors-top]] — Directors' URL captured 24 August 2012, plus the 11/20 batch: twenty cards, Vertigo before Godfather: Part I, The at =7. Status: KEEP; that order, and 400 Blows, The, are CONTESTED with the 2021 page; ranks 21–100 are DROP.
+- [[sight-and-sound-2012-equal-102-films]] — Eight film pages at critics' rank 102, each with 16 critic votes, and Lady Eve, The at 110th with 15. Status: KEEP. The Meshes second credit is CONTESTED. The =110 vote drop is superseded for the seven titles.
+- [[sight-and-sound-2012-equal-110-films]] — Six further film pages at critics' rank 110, each with 15 critic votes. Status: KEEP. olvidados, Los (1995) is not Los Olvidados (1950). The 2021 card for the 1950 film still prints no vote. The =117 vote drop is superseded for the ten titles.
+- [[sight-and-sound-2012-equal-117-films]] — Ten film pages at critics' rank 117, each with 14 critic votes. Status: KEEP. Dr. Strangelove's 1963 against 1964, and Hou Hsiao-hsien against Hou Hsiao-Hsien, are CONTESTED. The =127 drop is superseded for the sixteen titles.
+- [[sight-and-sound-2012-equal-127-films]] — Sixteen film pages at critics' rank 127, each with 13 critic votes. Status: KEEP. United Germany against Germany, and the title strings against the 2022 list, are CONTESTED. Out 1 has no directors rank. The ten-film drop at =144 is superseded.
+- [[sight-and-sound-2012-equal-144-films]] — Ten film pages at critics' rank 144, each with 12 critic votes. Status: KEEP. Blow Up against BLOW-UP, Napoleon against Napoléon, and Woman Under the Influence, A against the directors' card, are CONTESTED. The seventeen films at =154 stay unopened.
+- [[sight-and-sound-2012-poll-landing]] — Capture of 20 November 2014: 846 lists from 73 countries, 2,045 films, barely nine films by women in the top 250. Status: KEEP; "a quarter" is CONTESTED with the voter roster; ranks after 20 of that 250 are DROP.
+- [[sight-and-sound-2012-september-issue]] — September 2012 issue, page 56: 100-row critics' chart, Rashomon 41 votes, no Fear Eats the Soul. Status: KEEP; four votes and that title are CONTESTED with the 2021 page. Page 57 still prints no 1952 or 1962 votes.
+- [[sight-and-sound-2012-spring-film-page]] — Film page for Spring in a Small Town: header 127th, critics sidebar of 282 films through =235, directors sidebar of 106 film ids. Status: KEEP; the essay's no. 105 is CONTESTED. The first 101 rows match the 2021 hundred, not the September chart.
+- [[sight-and-sound-2012-unveiling]] — BFI article, record dated 2 August 2012: more than 1,000 approached, 846 lists received, Vertigo by 34 votes. Status: KEEP.
+- [[sight-and-sound-2022-critics-top-250]] — BFI critics' list page, 264 cards, 1,639 top-ten ballots. Status: KEEP; the PDF and the 1 December 2022 article contest a year, ranks, and credits.
+- [[sight-and-sound-2022-directors-100]] — BFI directors' list page, 104 cards, 480 ballots of ten films. Status: KEEP; *Mirror*'s place and the 2025 headcount are CONTESTED.
+- [[sight-and-sound-2022-results]] — BFI article of 1 December 2022, critics' top 20 and the directors' top. Status: KEEP; electorate and film-count figures are CONTESTED.
+- [[sight-and-sound-poll-presentation-2025]] — Sight and Sound page of 14 July 2025, with the 1,639-voter figure. Status: KEEP; electorate and film-count figures are CONTESTED.
+- [[sight-and-sound-polls-surveys]] — Nick James, editor: Kane beat Vertigo by two votes in 2002. Status: KEEP. That two is CONTESTED with the long list's 46 and 41. The 2 November 2016 capture still calls 2002 the latest poll.
+- [[tspdt-1000-analysis-2026]] — TSPDT analysis page: decade, colour, country, and continent counts. Status: KEEP; a women's total is DROP.
+- [[tspdt-1000-introduction-2026]] — TSPDT 2026 introduction, source counts and top 10. Status: KEEP; the unchanged top 100 is CONTESTED.
+- [[tspdt-1000-ranking-2026]] — TSPDT plain ranking, places 1–1,000, read 20 November 2026. Status: KEEP; the unchanged top 100 is CONTESTED.
+- [[tspdt-1000-sources]] — TSPDT A-list and B-list definitions. Status: KEEP; a numeric weight formula is DROP.
+- [[wga-101-best-written-tv-series]] — Guild list of 2 June 2013, 101 ranks, Sopranos received the most votes. Status: KEEP; the ballot design is DROP.
+
+## Concepts
+
+- [[critic-and-filmmaker-poll]] — Sight and Sound's invited polls, from the 1952 ballot of 63 and the 1962 ballot of 70 through the 2012 ballot of 846 received lists. Status: KEEP; the 1952 four-way last place, the 1962 issue label, the 1962 runners-up years, what 846 counts, the 2012 place of Spring in a Small Town, the September chart against the 2021 hundred, the 2012 directors' tied votes, the 2002 directors' order at 9, the 2002 composite of 10 beside Touch of Evil, Nick James's two-vote margin for 2002, the 2012 directors' order at =7, 358 against 359 director rows, the 1992 tie order, and Dr. Strangelove's year, are CONTESTED. The 16 August 2002 top tens print no votes. The 1972, 1982, and 1992 issues print Citizen Kane at 32, 45, and 43.
+- [[critic-score-aggregate]] — Metacritic's weighted average of published reviews, and the chart's exclusion under 7 reviews. Status: KEEP. Equal scores do not share one numeral.
+- [[english-language-limit]] — Where an opened book list states an English-language boundary, including Modern Library's since-1900 readers' rule and the nonfiction board's "published first in English." Status: KEEP. The 29 April 1999 press release's "written in English" is CONTESTED with that board sentence. The results page prints the readers' rule above the counts.
+- [[list-aggregation]] — TSPDT's A-list and B-list weighting, without a published multiplier. Status: KEEP; a numeric formula is DROP. The decade counts are on the analysis page.
+- [[points-ballot]] — BBC Culture's 10-to-1 points rule for a ranked top 10. Status: KEEP.
+- [[weighted-rating]] — IMDb's undisclosed title rating and its published Top 250 formula. Status: KEEP. The TV chart floor of 10000 users is CONTESTED with the formula's 25,000.
+
+## Entities
+
+- [[american-film-institute]] — Publisher of the tenth-anniversary American-film list. Status: KEEP; *The General*'s year is CONTESTED.
+- [[apple-music]] — Publisher of the 2024 album hundred. Status: KEEP.
+- [[bbc-culture]] — Publisher of the 19 October 2021 television poll. Status: KEEP.
+- [[british-film-institute]] — Publisher of the Sight and Sound polls from 1952 through 2022, and of the 1999 BFI 100. Status: KEEP; its pages disagree on the 1952 last-place tie, on the 1962 issue label, on the 1962 runners-up years, on the 2012 place of *Jeanne Dielman*, on four 2012 vote counts, on *Spring in a Small Town*, on the directors' count, on *Mirror*, on the 2002 spelling of Règle, on the 2002 directors' order at 9, on a 2002 composite of 10 beside *Touch of Evil*, on Nick James's two-vote margin for 2002, on the 2012 directors' order at =7, on the 1992 tie order, on the year of *The General*, on *Dr. Strangelove*'s 1963 against 1964, on Hou Hsiao-hsien against Hou Hsiao-Hsien, on Michael Caine's six, and on Nic Roeg and Sidney J. Furie.
+- [[de-norske-bokklubbene]] — Publisher of the 2009 release and of the unranked hundred. Status: KEEP; a rank after Don Quixote is DROP.
+- [[edge-magazine]] — Publisher of the 2 July 2007 hundred, the 2009 hundred, the 2015 special, and the December 2023 lifetime poll. Status: KEEP. Number crunching names Fire Emblem and Dragon Quest as vote-split victims and gives no tally. The magazine text of ranks 1–80 stays unread. A 7 October 2023 news page prints them. A voter total is DROP. "Best," "most important," and "greatest" all stay, and Grag Lobanov stays against Greg.
+- [[great-books-of-the-western-world]] — 1952 set, the 1990 catalog, and Adler's 1997 selection note: 511 works, four titles proposed for omission. Status: KEEP; the 1990 edition string is CONTESTED.
+- [[ign]] — Publisher of the 2018, 2019, and 31 December 2021 top 100s. Super Mario World is first on the earlier two. Breath of the Wild is first in 2021. Status: KEEP; a staff count is DROP. The 2019 change notes are CONTESTED.
+- [[imdb]] — Publisher of the Ratings FAQ, the 15 November 2026 movie chart, and the 10 November 2026 TV chart. Status: KEEP; the TV floor is CONTESTED. The 11 November requests stay DROP.
+- [[metacritic]] — Publisher of the Metascore and the best-games chart, including the 22 November 2026 hundred. Status: KEEP; the Tekken 3 card date is CONTESTED.
+- [[modern-library]] — Publisher of the board hundred, the readers' hundred, the nonfiction hundreds, the about-page vote total, the 29 April 1999 press release, the 8 May 1999 board roster, and the 12 October 1999 counts. Status: KEEP; rank 63, the two readers' hundreds, 194,829 against 196,852, two nonfiction author lines, Williams James, the Schlesinger string, and the press release's language and spellings are CONTESTED.
+- [[polygon]] — Publisher of the 27 November 2017 five hundred, Tetris first. The 30 November capture of ranks 101–200 matches. Status: KEEP; the 2017 cutoff is CONTESTED.
+- [[rolling-stone]] — Publisher of the 2016 and 2022 television hundreds. Status: KEEP.
+- [[they-shoot-pictures-dont-they]] — Compiler of the 2026 1,000 Greatest Films. Status: KEEP for the 1,000 places and the A/B rule. The top 100 is CONTESTED.
+- [[writers-guild-of-america]] — Publisher of the 2013 list of 101 series. Status: KEEP; the ballot design is DROP.
+
+## Syntheses
+
+- [[album-list-methods]] — How the opened Rolling Stone album pages and the Apple list differ. Status: KEEP. Ballot ranks 3–49 are DROP. The unread 2003 middle is superseded.
+- [[album-list-overlap]] — Albums read in the opened Rolling Stone tops, the Apple 100, and the 1999 Le Monde hundred. Status: KEEP.
+- [[book-list-methods]] — What the opened book lists measure, including the Modern Library readers'-poll totals, the 12 October 1999 nonfiction counts, the Radcliffe hundred, the nonfiction hundreds, the 29 April 1999 press release, the 8 May 1999 board marks, the BBC Big Read stages of October and December 2003, the 2 October 2003 press pack, and the 13 December 2003 vote total. Status: KEEP, CONTESTED, and DROP, by claim.
+- [[book-list-overlap]] — Titles read on two or three of the English-language hundreds, with Le Monde ranks noted beside them. The BBC hundred's twelve and thirty stay. Ranks 101–200 are not a new column. Status: KEEP.
+- [[defensible-top-250]] — The inclusion rule that uses only opened, dated lists. Status: KEEP. It is not a ranking. The IMDb TV floor stays unsettled.
+- [[game-list-methods]] — Metacritic's critic average, Edge's 2007, 2009, and 2015 hundreds, the December 2023 ranks 81–100 and vote-split note, the 5 October 2023 top ten, the 2017 news-page hundred, IGN's hundreds, and Polygon's five hundred. Status: KEEP. The magazine text of issue 390's ranks 1–80 is DROP. The 2017 title strings, the Polygon 2017 cutoff, the 2019 notes, Yakuza 0's year, and "most important" are CONTESTED.
+- [[game-list-overlap]] — Titles read across the opened game lists, including Edge's December 2023 ranks 81–100. Status: KEEP. The highest count on the page is eight. The 2017 news pages are not a new column. The tables were not rebuilt.
+- [[movie-list-methods]] — What the opened movie lists measure, and where they disagree. Status: KEEP, CONTESTED, and DROP, by claim. The 1952 and 1962 vote totals, the 1972, 1982, and 1992 issue votes, the 2002 polls, the September 2002 British-film count of 32, the 1999 BFI 100, the 2012 chart, and the ten film pages at critics' rank 117 are included.
+- [[movie-list-overlap]] — Titles read on more than one opened movie list. Eight films are on eight lists once the 2012 Sight and Sound polls are counted. Status: KEEP. The 2002 polls are not columns. The tables were not rebuilt.
+- [[television-list-methods]] — What the opened television lists measure, including the 10 November 2026 IMDb chart. Status: KEEP. The TV floor is CONTESTED. The 11 November empty response stays DROP.
+- [[tv-list-overlap]] — Titles read on two or more opened television lists. Thirteen of the fifteen four-list titles are also on the 10 November 2026 IMDb snapshot. Status: KEEP.
